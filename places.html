@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places - City Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="places-page">
+<header>
+  <nav>
+    <h1>City Explorer</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="places.html">Places</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Most Popular Places</h2>
+    <br><br>
+    <hr><hr>
+    <br>
+    <p>Explore a curated selection of the most popular and exciting places in the city, from delicious restaurants and relaxing parks to cultural museums and vibrant shopping destinations. Whether you're looking for a cozy spot to enjoy a meal, a peaceful escape into nature, or a place rich in history and entertainment, this page helps you discover the best experiences around you.</p>
+    <br>
+    <hr><hr>
+    <br><br>
+
+    <div class="filters">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="restaurant">Restaurants</button>
+        <button class="filter-btn" data-category="park">Parks</button>
+        <button class="filter-btn" data-category="museum">Museums</button>
+        <button class="filter-btn" data-category="shopping">Shopping</button>
+      </div>
+      
+      <div class="sort-buttons">
+        <span>Sort by:</span>
+        <button class="sort-btn" data-sort="rating">Rating</button>
+        <button class="sort-btn" data-sort="name">Name A-Z</button>
+      </div>
+      
+      <select id="categoryFilter" style="display: none;">
+        <option value="all">All Categories</option>
+        <option value="restaurant">Restaurants</option>
+        <option value="park">Parks</option>
+        <option value="museum">Museums</option>
+        <option value="shopping">Shopping</option>
+      </select>
+    </div>
+
+    <div class="search-box">
+      <label for="searchInput" class="visually-hidden">Search places</label>
+      <input type="text" id="searchInput" placeholder="Search for places...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="places" id="placesContainer">
+      <div class="card" data-category="restaurant">
+        <img src="resturants.webp" alt="Huqqabaz restaurant food">
+        <div class="text">
+          <h3>Huqqabaz Restaurant</h3>
+          <p class="category">Category: Restaurant</p>
+          <p>Enjoy delicious food in a cozy atmosphere.</p>
+          <p class="rating">⭐ 4.5</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="restaurant">
+        <img src="hashimresturant.jpg" alt="Hashim restaurant falafel">
+        <div class="text">
+          <h3>Hashim Restaurant</h3>
+          <p class="category">Category: Restaurant</p>
+          <p>One of the oldest and most iconic eateries in Amman.</p>
+          <p class="rating">⭐ 4.9</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="park">
+        <img src="EcoPark.jpg" alt="Jordan Eco Park trees">
+        <div class="text">
+          <h3>Jordan Eco Park</h3>
+          <p class="category">Category: Park</p>
+          <p>A beautiful natural escape from the city.</p>
+          <p class="rating">⭐ 4.7</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="museum">
+        <img src="homepagemuseum.jpg" alt="Royal Tank Museum tanks">
+        <div class="text">
+          <h3>Royal Tank Museum</h3>
+          <p class="category">Category: Museum</p>
+          <p>Discover history and military heritage.</p>
+          <p class="rating">⭐ 4.6</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="shopping">
+        <img src="Tajmall.jpg" alt="Taj Mall exterior">
+        <div class="text">
+          <h3>Taj Mall</h3>
+          <p class="category">Category: Shopping</p>
+          <p>One of the best shopping destinations in Amman.</p>
+          <p class="rating">⭐ 4.4</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="shopping">
+        <img src="citymall.webp" alt="City Mall entrance">
+        <div class="text">
+          <h3>City Mall</h3>
+          <p class="category">Category: Shopping</p>
+          <p>Premier shopping and entertainment destination in Amman.</p>
+          <p class="rating">⭐ 4.1</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="park">
+        <img src="KingHusseinPark.webp" alt="King Hussein Park gardens">
+        <div class="text">
+          <h3>King Hussein Park</h3>
+          <p class="category">Category: Park</p>
+          <p>Perfect for walking, relaxing, and family time.</p>
+          <p class="rating">⭐ 4.8</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+
+      <div class="card" data-category="museum">
+        <img src="theater.jpg" alt="Roman Theater amphitheater">
+        <div class="text">
+          <h3>Roman Theater</h3>
+          <p class="category">Category: Museum</p>
+          <p>A famous landmark in the Jordanian capital.</p>
+          <p class="rating">⭐ 4.7</p>
+        </div>
+        <a href="place-details.html">View Details</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>City Explorer</h3>
+      <p>Discover the best places, attractions, and experiences around your city.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: info@cityexplorer.com</p>
+      <p>Phone: +962 7 0000 0000</p>
+      <p>Location: Amman, Jordan</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 City Explorer | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="places.js"></script>
+</body>
+</html>
